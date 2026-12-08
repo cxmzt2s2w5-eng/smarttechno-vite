@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея техники</title>
+  <meta name="description" content="Галерея техники Apple: iPhone, MacBook и AirPods. Поиск, избранное и вкладки по категориям.">
+  <meta name="keywords" content="галерея, техника, iPhone, MacBook, AirPods, JavaScript">
+  <meta property="og:title" content="Галерея техники">
+  <meta property="og:description" content="Галерея техники Apple: поиск, избранное и вкладки по категориям.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+  <header>
+    <h1>Галерея техники</h1>
+    <div class="header-right">
+      <span>Всего артефактов: <b id="counter">0</b></span>
+      <button id="theme-btn">Сменить тему</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="banner" class="banner hidden" role="alert"></div>
+
+    <div class="add-form">
+      <input id="artifact-title" placeholder="Название" aria-label="Название">
+      <input id="artifact-category" placeholder="Категория" aria-label="Категория">
+      <input id="artifact-image" placeholder="URL изображения" aria-label="URL изображения">
+      <button id="add-btn">Добавить артефакт</button>
+    </div>
+
+    <div class="search-box">
+      <input id="search" placeholder="Поиск по названию или категории" aria-label="Поиск по названию или категории">
+    </div>
+
+    <div id="tabs">
+      <button id="all-tab" class="tab active">Все</button>
+    </div>
+
+    <div id="gallery"></div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button id="modal-close">Закрыть</button>
+      <img id="modal-img" src="images/iphone.webp" alt="Фото товара">
+      <h2 id="modal-title">Название</h2>
+      <p id="modal-category" class="category"></p>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
